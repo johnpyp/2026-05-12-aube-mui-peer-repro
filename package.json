@@ -1,0 +1,13 @@
+{
+  "name": "aube-mui-peer-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "aube@1.11.0",
+  "scripts": {
+    "inspect": "node inspect-peers.cjs"
+  },
+  "dependencies": {
+    "@textea/json-viewer": "4.0.1"
+  }
+}
